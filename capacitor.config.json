@@ -2,6 +2,7 @@
   "appId": "co.linolife.aapp",
   "appName": "Lino Life",
   "webDir": "www",
+  "backgroundColor": "#ffffff",
   "server": {
     "errorPath": "offline.html",
     "url": "https://linolife.co/aapp"
